@@ -2,8 +2,7 @@
 # 🎉 FastAPI CRUD Todo with SQLite
 
 ## Overview 📚
-This project is a simple FastAPI application that demonstrates CRUD (Create, Read, Update, Delete) operations using an SQLite database. It's perfect for beginners who want to learn how to build web APIs with FastAPI, Python, and SQLAlchemy.
-
+This project is a simple FastAPI application that demonstrates CRUD (Create, Read, Update, Delete) operations using an SQLite database,FastAPI, Python, and SQLAlchemy.
 ## Features 🔑
 - **CRUD Operations**: Easily create, read, update, and delete Todo items using FastAPI endpoints.
 - **SQLite Database**: Lightweight and easy-to-set-up database solution.
@@ -11,7 +10,7 @@ This project is a simple FastAPI application that demonstrates CRUD (Create, Rea
 - **Modular Structure**: Clean and modular project structure using routers, models, and schemas.
 
 ## Requirements 📋
-- **Python 3.7+**
+- **Python 3.11+**
 - **FastAPI**
 - **Uvicorn**
 - **SQLAlchemy**
@@ -21,12 +20,7 @@ This project is a simple FastAPI application that demonstrates CRUD (Create, Rea
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/lymanny/FastAPI-CRUD-Todo.git
-    ```
-
-2. **Navigate into the project directory**:
-    ```bash
-    cd FastAPI-CRUD-Todo
+   git clone https://github.com/Farhan-Projects/FastApi-Todo.git
     ```
 
 ## Create a Virtual Environment & Activate It 💻
@@ -40,12 +34,7 @@ Before running the project, it's best to use a virtual environment to manage dep
 
 2. **Activate the virtual environment**:
 
-   - On **macOS/Linux**:
-     ```bash
-     source env/bin/activate
-     ```
-
-   - On **Windows**:
+   **Windows**:
      ```bash
      .\env\Scripts\activate
      ```
@@ -83,10 +72,3 @@ FastAPI-CRUD-Todo/
 
 ## Contributing 🤝
 Contributions are welcome! Please feel free to submit issues, fork the repository, and create pull requests.
-
-## License 📄
-This project is licensed under the [MIT License](LICENSE).
-
-## Author 👩‍💻
-lymanny - iOS Developer  
-🌐 [Portfolio](https://lymanny.onrender.com)
